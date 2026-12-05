@@ -18,6 +18,8 @@ export type Service = {
   titleAccent?: string;
   oneLiner: string;
   description: string;
+  /** Trimmed search-result description (about 155 characters). Falls back to `description`. */
+  metaDescription?: string;
   tiers?: Tier[];
   good: string[];
   skip: string[];
@@ -37,12 +39,14 @@ export const services: Record<string, Service> = {
     slug: "websites",
     name: "Web development",
     shortName: "Websites",
-    title: "Websites that earn their keep.",
+    title: "Small business websites that earn their keep.",
     titleAccent: "earn their keep",
     oneLiner:
       "Sites that load fast, explain what you do, and make it easy for people to reach you.",
     description:
       "Anything from a tight one-pager to a full site built to bring in leads. We design it and we build it. Every site ships with proper SEO and accessible markup, and from the Growth Site tier up, you can edit it yourself.",
+    metaDescription:
+      "Small business websites, designed and built in South Florida. Proper SEO and accessible markup on every site. Start with a free audit.",
     tiers: [
       {
         name: "Starter Lead Site",
@@ -97,12 +101,14 @@ export const services: Record<string, Service> = {
     slug: "mobile",
     name: "Mobile development",
     shortName: "Mobile apps",
-    title: "Apps and games that actually ship.",
+    title: "Mobile apps and games that actually ship.",
     titleAccent: "actually ship",
     oneLiner:
       "iOS and Android apps (and mobile games), designed, built, and shipped to the stores.",
     description:
       "We've taken mobile apps and games from first idea to a live listing in the App Store and Google Play. They feel native, they run fast, and they're built to keep getting updates instead of being abandoned the week after launch.",
+    metaDescription:
+      "iOS and Android apps and mobile games, designed, built, and shipped to the App Store and Google Play. App MVPs from $6,000.",
     tiers: [
       {
         name: "App MVP",
@@ -164,6 +170,8 @@ export const services: Record<string, Service> = {
       "Custom software for teams that no off-the-shelf tool fits: CRMs, client portals, booking systems, and the internal tools that hold it all together.",
     description:
       "Off-the-shelf software makes you adapt to it: the same fields, the same workflow, and the same vocabulary as every other customer. We flip that around and build it around your terminology and your process. We design it, build it, host it, and support it, and it's yours.",
+    metaDescription:
+      "Off-the-shelf software makes you work its way. elefox studio builds CRMs, client portals, and internal tools around yours, from $3,500.",
     tiers: [
       {
         name: "Custom CRM",
@@ -221,11 +229,13 @@ export const services: Record<string, Service> = {
     slug: "brand",
     name: "Branding",
     shortName: "Branding",
-    title: "Brand that reads as professional, and feels like you.",
+    title: "Branding that reads as professional, and feels like you.",
     titleAccent: "feels like you",
     oneLiner: "Brand kits, social templates, and newsletters that keep you looking like you, everywhere.",
     description:
       "A logo is just the start. We build the kit, the templates, and the routine that keep your business looking consistent everywhere you show up.",
+    metaDescription:
+      "A logo is just the start. Brand kits, templates, and a routine that keep your business looking consistent everywhere you show up.",
     tiers: [
       {
         name: "Brand Creation",
@@ -294,6 +304,8 @@ export const services: Record<string, Service> = {
       "For founders who need brand, site, app, and the systems behind them, without hiring five vendors to wrangle.",
     description:
       "When you're just getting off the ground, you don't need five freelancers and a project manager to herd them. We're one studio that takes an early-stage business from idea to launched: brand, website, product, and the tools to run it, built together so everything fits.",
+    metaDescription:
+      "One studio takes an early-stage business from idea to launch: brand, website, product, and the tools to run it. Launch Package from $8,000.",
     tiers: [
       {
         name: "Launch Package",
@@ -337,12 +349,14 @@ export const services: Record<string, Service> = {
     slug: "ai",
     name: "AI & automation",
     shortName: "AI & automation",
-    title: "AI, but only where it helps.",
+    title: "AI automation, but only where it helps.",
     titleAccent: "where it helps",
     oneLiner:
       "We help you figure out where AI fits in your business, and quietly wire it in.",
     description:
       "Tell us what's eating your team's time and we'll tell you straight whether automation can fix it. If it can, we scope a small pilot and build it. If it can't, we'll say so, and nobody gets a chatbot they didn't need.",
+    metaDescription:
+      "Tell us what's eating your team's time and we'll tell you straight whether automation can fix it. If it can't, we'll say so.",
     good: [
       "You have repetitive work eating your team's hours",
       "You've tried an AI tool but it didn't fit your real workflow",

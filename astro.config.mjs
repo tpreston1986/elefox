@@ -17,8 +17,18 @@ export default defineConfig({
   security: { checkOrigin: false },
   integrations: [
     sitemap({
-      filter: (page) =>
-        !page.includes("/lp/") && !page.includes("/brand") && !page.includes("/sign-in"),
+      // Hide the private brand guide at /brand (and anything under it), but
+      // keep /services/brand, which is a real service page.
+      filter: (page) => {
+        const path = new URL(page).pathname.replace(/\/+$/, "");
+        return (
+          !path.startsWith("/lp/") &&
+          path !== "/lp" &&
+          path !== "/brand" &&
+          !path.startsWith("/brand/") &&
+          !path.includes("/sign-in")
+        );
+      },
       // List pages without the trailing slash: that's the address the site
       // links to, redirects to, and names as canonical.
       serialize(item) {

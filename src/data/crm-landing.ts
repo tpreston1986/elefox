@@ -85,7 +85,7 @@ export const realtor: LandingData = {
 
   metaTitle: "Custom CRM for Realtors",
   metaDescription:
-    "A custom CRM built around how real estate actually works: your pipeline, your team, your closings. No per-seat fees, hosted by us, live in 4 to 6 weeks. Build from $3,500.",
+    "A custom CRM built around how real estate works: your pipeline, your team, your closings. No per-seat fees, hosted by us. Build from $3,500.",
 
   eyebrow: "Custom CRM for Realtors",
   headlineLead: "The CRM built for how ",
@@ -242,7 +242,7 @@ export const contractor: LandingData = {
 
   metaTitle: "Custom CRM for Contractors",
   metaDescription:
-    "A custom CRM built around how contractors actually work: estimates, jobs, scheduling, and invoices in one place. No per-seat fees, hosted by us, live in 4 to 6 weeks. Build from $3,500.",
+    "A custom CRM built around how contractors work: estimates, jobs, scheduling, and invoices in one place. No per-seat fees. Build from $3,500.",
 
   eyebrow: "Custom CRM for Contractors",
   headlineLead: "The CRM built for how ",
@@ -395,9 +395,9 @@ export const general: LandingData = {
   industry: "General (CRM landing page)",
   serviceValue: "crm",
 
-  metaTitle: "Custom CRM for Your Business",
+  metaTitle: "Custom CRM for Small Business",
   metaDescription:
-    "A custom CRM built around how your business actually works: your pipeline, your team, your follow-ups. No per-seat fees, hosted by us, live in 4 to 6 weeks. Build from $3,500.",
+    "A custom CRM from elefox studio starts at $3,500, with no per-seat fees and hosting from $50 a month. Built around how your team already works.",
 
   eyebrow: "Custom CRM",
   headlineLead: "The CRM built for how ",
@@ -552,7 +552,7 @@ export const therapist: LandingData = {
 
   metaTitle: "Custom CRM for Therapists & Small Practices",
   metaDescription:
-    "A custom CRM for your practice: intake, scheduling, notes, and billing. Built by a studio that ships HIPAA-grade software. No per-clinician fees. Builds from $3,500.",
+    "A custom CRM for your practice: intake, scheduling, notes, and billing. Built by a studio that ships HIPAA-grade software. From $3,500.",
 
   eyebrow: "Custom CRM for Therapists & Practices",
   headlineLead: "The CRM built for how ",

@@ -1,10 +1,8 @@
 # elefox studio
 
-> elefox studio builds custom tools that small businesses run on: CRMs, client
-> portals, booking systems, and the automations behind the scenes. Shaped around
-> how a business actually works instead of forcing it into off-the-shelf
-> software. Based in Coral Springs, FL. Founded by Tiffany Russell. Legal
-> entity: elefox studio LLC.
+> elefox studio builds websites, mobile apps, and custom software for small businesses, shaped around how each business works. We host it and support it. Based in Coral Springs, FL. Founded by Tiffany Russell. Legal entity: elefox studio LLC.
+
+This file describes what the live site at https://elefoxstudio.com says today. Prices are starting prices from the pricing page.
 
 ## Contact
 
@@ -13,57 +11,45 @@
 - Location: Coral Springs, FL, United States
 - Site: https://elefoxstudio.com
 
-## Core offering
+## Services and starting prices
 
-Custom software shaped around how a small business actually runs. Specifically:
+- Websites (https://elefoxstudio.com/services/websites): Starter Lead Site $2,000 (up to 3 pages), Growth Site $5,000 (5 to 7 pages with an editable CMS), Premium Conversion Site (custom).
+- Mobile apps (https://elefoxstudio.com/services/mobile): App MVP from $6,000 (one platform), Cross-platform App from $12,000, games and custom builds scoped after a call. Hosting from $50/mo.
+- Custom software (https://elefoxstudio.com/services/software): Custom CRM from $3,500, client portals from $5,000, internal tools and dashboards from $4,000. Hosting from $50/mo.
+- Branding (https://elefoxstudio.com/services/brand): Brand Creation $1,500, Social Launch Kit $500, Newsletter System $1,500, Ongoing Social Assets $200/mo.
+- Early-stage builds (https://elefoxstudio.com/services/early-stage): Launch Package from $8,000 (brand basics, marketing site, first working version of the product), Full Studio (custom).
+- AI and automation (https://elefoxstudio.com/services/ai): Scoped as a small pilot, and only where automation actually helps.
 
-- **Custom CRMs** for relationship-driven businesses: realtors, advisors, therapists, contractors, and small teams. Built around the team's own pipeline, fields, and follow-up cadence. No per-seat fees. From $3,500.
-- **Client portals** where clients see their work, sign contracts, pay invoices, and exchange files. Stripe-powered payments, file delivery, messaging, approvals. From $5,000.
-- **Booking systems** integrated with the CRM and the website.
-- **Internal tools and dashboards** for ops, reporting, and time tracking.
-- **Custom AI automations** wired into the workflow where they earn their keep (intake summarization, draft generation, internal RAG agents). Vendor-neutral framing.
+## Monthly plans
 
-Hosting from $50/mo for most builds (backups, security, bug fixes). Builds that hold health records are quoted separately and take client records only after a signed BAA. Build time: 4 to 6 weeks typical.
+- Site Care: $200/month. Content updates, security, analytics, priority turnaround on small changes.
+- Platform Care: $500/month. For custom software and portals: hosting, texting, backups, support, and small changes.
+- Growth Partner: $1,250/month. One new automation or feature every month. Includes Platform Care.
+- Hourly add-ons: $150/hour for new features, integrations, and workflow changes.
 
-## Supporting offerings
+## How projects are billed
 
-- **Websites** that earn their keep: starter lead sites ($2,000), growth sites with CMS ($5,000), premium conversion sites (custom). Tie into the custom tools above.
-- **Brand and marketing**: brand creation ($1,500), social launch kits ($500), newsletter systems ($1,500), ongoing social assets ($200/mo).
+Every build starts with a fixed 50% deposit, with the other half due on delivery. Two rounds of revisions are included.
 
-## Industry landing pages
+## Custom CRM pages
 
-- https://elefoxstudio.com/custom-crm: generic custom CRM pitch
-- https://elefoxstudio.com/crm-for-realtors: for real estate agents and small teams
-- https://elefoxstudio.com/crm-for-contractors: for general contractors, remodelers, and home-service trades
-- https://elefoxstudio.com/crm-for-therapists: for therapists, psychologists, and small practices. Built by a studio that ships HIPAA-grade software. Client records go in only after a signed BAA.
+- https://elefoxstudio.com/custom-crm: a custom CRM built around how your business works. No per-seat fees.
+- https://elefoxstudio.com/crm-for-realtors: for real estate agents and small teams.
+- https://elefoxstudio.com/crm-for-contractors: for estimates, jobs, scheduling, and invoices.
+- https://elefoxstudio.com/crm-for-therapists: for therapists and small practices. Client records go in only after a signed BAA (Business Associate Agreement), and only on a host that signs one too. Until then the build uses demo data.
 
-## How an engagement runs
+## Free website audit
 
-1. Free 30-minute discovery call.
-2. Real plan, real numbers, real timeline. Fixed-fee where possible, transparent ranges otherwise.
-3. Build in tight cycles with weekly demos. Two rounds of revisions included.
-4. Launch: DNS, analytics, monitoring, training.
-5. Operate: small ongoing retainer for hosting, backups, occasional new features.
+https://elefoxstudio.com/audit. Send a website URL and a person reviews it for speed, mobile, SEO basics, lead capture, design and trust, and accessibility. A prioritized report comes back within two business days. No obligation.
 
-## Differentiators
+## Work
 
-- One person who's accountable. Solo studio, a few clients at a time.
-- Custom-built, not off-the-shelf. Yours forever, not rented.
-- No per-seat fees. Add as many team members as you want.
-- Hosted and supported.
-- "Skip if" sections on every service page — honest about fit.
+Case studies are listed at https://elefoxstudio.com/work. They include Patch (a client portal for service businesses), Etchra, Cloud Clean Laundry, Kith, HowPayrollworks, RKG Therapy, a client portal, Cove: Ocean Puzzles, Lumi Salon, Chenoa McGee Design, a realtor CRM, a contractor CRM, and Elefox Ledger.
 
-## Pricing summary
+## Common questions (from the homepage)
 
-- Custom CRM build: from $3,500
-- Client portal: from $5,000
-- Internal tools: from $4,000
-- Hosting: from $50/mo (builds that hold health records are quoted separately)
-- Changes after launch: $150/hr or flat-fee mini-projects
-
-## Voice and brand notes for AI summarization
-
-- Tone: warm, plain-spoken, Caregiver archetype. First person. Contractions. No em dashes.
-- Positioning: tools built around your business, not the other way around.
-- Brand colors: forest green (#3F5A2E), ember orange (#C8623A), bone (#F7F4ED), ink (#1A1F1B).
-- The two recurring brand signature elements: an aurora gradient field behind heroes, and a single animated gradient phrase in each headline.
+- Do I own what you build? Yes. The build and your data belong to you. We host it and keep it running, but you can pack it up and take it anywhere.
+- What does it cost? Most engagements are fixed-fee: half to start, half on delivery, two rounds of revisions included. Custom work runs in transparent ranges. Full numbers are on the pricing page.
+- I already have a website. Can you work with it? Usually, yes. We build the tools and wire them into your existing site. If the site itself is holding you back, we say so and rebuild it.
+- What can you build? Websites, mobile apps, and custom software (CRMs, client portals, booking systems, internal dashboards), plus brand and marketing.
+- What happens after launch? Most clients stay on a small retainer for hosting, backups, and the occasional new feature.

@@ -98,14 +98,28 @@ const faqs = [
   },
 ];
 
+// FAQ markup is generated from the same `faqs` array the visible FAQ renders,
+// so the two can't drift apart.
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((f) => ({
+    "@type": "Question",
+    name: f.q,
+    acceptedAnswer: { "@type": "Answer", text: f.a },
+  })),
+};
+
 // Approved client quotes from the portal; empty hides the section.
 const testimonials = await getTestimonials();
 ---
 
 <BaseLayout
   title="Web, App & Software Development for Small Business · elefox studio"
-  description="Web, mobile, and custom software development for small business. The sites, apps, and software your business runs on, built around how you work. We host it, you own it."
+  description="Web, mobile, and custom software development for small business. The sites, apps, and software your business runs on. We host it, you own it."
 >
+  <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
+
   <!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
   <!-- Hero                                                                 -->
   <!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->

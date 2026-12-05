@@ -49,7 +49,15 @@ const orgSchema = {
     addressRegion: "FL",
     addressCountry: "US",
   },
-  areaServed: { "@type": "Country", name: "United States" },
+  areaServed: [
+    { "@type": "Country", name: "United States" },
+    { "@type": "City", name: "Coral Springs" },
+    { "@type": "City", name: "Parkland" },
+    { "@type": "City", name: "Coconut Creek" },
+    { "@type": "City", name: "Margate" },
+    { "@type": "City", name: "Tamarac" },
+    { "@type": "AdministrativeArea", name: "Broward County, FL" },
+  ],
   description:
     "elefox studio builds websites, mobile apps, and custom software for small businesses, shaped around how you work. We host it, and you own it.",
   sameAs: [
