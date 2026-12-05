@@ -15,7 +15,7 @@ This file describes what the live site at https://elefoxstudio.com says today. P
 
 - Websites (https://elefoxstudio.com/services/websites): Starter Lead Site $2,000 (up to 3 pages), Growth Site $5,000 (5 to 7 pages with an editable CMS), Premium Conversion Site (custom).
 - Mobile apps (https://elefoxstudio.com/services/mobile): App MVP from $6,000 (one platform), Cross-platform App from $12,000, games and custom builds scoped after a call. Hosting from $50/mo.
-- Custom software (https://elefoxstudio.com/services/software): Custom CRM from $3,500, client portals from $5,000, internal tools and dashboards from $4,000. Hosting from $50/mo.
+- Custom software (https://elefoxstudio.com/services/software): Custom CRM from $3,500, client portals from $5,000, internal tools and dashboards from $4,000. Hosting from $50/mo. Custom CRMs usually go live in 4 to 6 weeks. The custom software roster is capped at 25 active clients.
 - Branding (https://elefoxstudio.com/services/brand): Brand Creation $1,500, Social Launch Kit $500, Newsletter System $1,500, Ongoing Social Assets $200/mo.
 - Early-stage builds (https://elefoxstudio.com/services/early-stage): Launch Package from $8,000 (brand basics, marketing site, first working version of the product), Full Studio (custom).
 - AI and automation (https://elefoxstudio.com/services/ai): Scoped as a small pilot, and only where automation actually helps.

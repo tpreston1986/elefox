@@ -183,7 +183,7 @@ export const services: Record<string, Service> = {
           "Custom fields, stages, automations",
           "Built around your terminology",
           "Relationship-first contact + activity tracking",
-          "6-week typical build",
+          "Live in 4 to 6 weeks",
           "Hosting from $50/mo: backups, uptime, bug fixes",
         ],
       },

@@ -5,7 +5,7 @@
 ## Services
 - [Websites](https://elefoxstudio.com/services/websites): Small business websites from $2,000, with SEO and accessible markup on every site.
 - [Mobile apps](https://elefoxstudio.com/services/mobile): iOS and Android apps and mobile games, from $6,000.
-- [Custom software](https://elefoxstudio.com/services/software): CRMs, client portals, booking systems, and internal tools, from $3,500, with hosting from $50/mo.
+- [Custom software](https://elefoxstudio.com/services/software): CRMs, client portals, booking systems, and internal tools, from $3,500, with hosting from $50/mo. Custom CRMs usually go live in 4 to 6 weeks.
 - [Branding](https://elefoxstudio.com/services/brand): Brand kits, social templates, and newsletters, from $500.
 - [Early-stage builds](https://elefoxstudio.com/services/early-stage): Brand, website, and a first working product from one studio, from $8,000.
 - [AI and automation](https://elefoxstudio.com/services/ai): Automation scoped as a small pilot, only where it helps.
