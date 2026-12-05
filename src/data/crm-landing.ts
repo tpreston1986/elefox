@@ -397,7 +397,7 @@ export const general: LandingData = {
 
   metaTitle: "Custom CRM for Small Business",
   metaDescription:
-    "A custom CRM from elefox studio starts at $3,500, with no per-seat fees and hosting from $50 a month. Built around how your team already works.",
+    "A custom CRM from elefox studio starts at $3,500 and goes live in 4 to 6 weeks. No per-seat fees, and it's built around how your team already works.",
 
   eyebrow: "Custom CRM",
   headlineLead: "The CRM built for how ",
