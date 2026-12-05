@@ -9,7 +9,7 @@ import { services } from "../../data/services";
 const s = services["early-stage"];
 ---
 
-<BaseLayout title="Custom build for early-stage business" description={s.description}>
+<BaseLayout title="Custom build for early-stage business" description={s.metaDescription ?? s.description}>
   <ServiceHero
     index="07"
     category={s.name}
