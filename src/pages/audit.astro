@@ -5,7 +5,7 @@ import Container from "../components/Container.astro";
 import Button from "../components/Button.astro";
 import InlineLeadForm from "../components/InlineLeadForm.astro";
 
-// What the audit covers.
+// What the audit covers. A `wide` card spans the leftover row (seven cards in a three-column grid).
 const checks = [
   { t: "Speed & performance", p: "Load times, image weight, the lag that makes visitors bounce before they read a word." },
   { t: "Mobile experience", p: "How it actually behaves on a phone, where most of your traffic already is." },
@@ -13,6 +13,12 @@ const checks = [
   { t: "Lead capture", p: "Whether the path from visitor to inquiry is obvious, or quietly leaking prospects." },
   { t: "Design & trust", p: "First impressions: does it look like a business someone should hand money to?" },
   { t: "Accessibility", p: "The things that lock out real users, and increasingly, invite legal trouble." },
+  {
+    t: "AI search",
+    p: "Whether AI assistants can read your site, and what they actually say when someone asks about a business like yours.",
+    tag: "New",
+    wide: true,
+  },
 ];
 
 // How it works.
@@ -25,13 +31,13 @@ const steps = [
 
 <BaseLayout
   title="Free Website Audit"
-  description="A free, no-strings audit of your website: speed, mobile, SEO, lead capture, and whatever else is costing you customers. Reviewed by a real person at a real studio."
+  description="A free, no-strings audit of your website: speed, mobile, SEO, AI search, and lead capture. Reviewed by a real person and back to you in two business days."
 >
   <!-- Hero -->
   <PageHeader
     title="Find out what your website is costing you."
     accent="costing you"
-    lede="A free audit of your site: speed, mobile, SEO, and the little things that lose you leads. A real person reviews it, so you get notes you can act on instead of an automated score."
+    lede="A free audit of your site: speed, mobile, SEO, how AI search sees you, and the little things that lose you leads. A real person reviews it, so you get notes you can act on instead of an automated score."
   >
     <div class="mt-8 flex flex-wrap items-center gap-4">
       <Button href="#lead" size="lg">Get my free audit</Button>
@@ -48,14 +54,15 @@ const steps = [
   <section id="checks" class="py-20 md:py-28 scroll-mt-24">
     <Container size="full">
       <div data-reveal class="max-w-2xl mb-12 md:mb-16">
-        <h2>Six places a website leaks money.</h2>
+        <h2>Seven places a website leaks money.</h2>
       </div>
       <div data-reveal-stagger class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 md:gap-6">
         {
           checks.map((c) => (
-            <div class="rounded-2xl border border-fog bg-white p-7 md:p-8">
+            <div class:list={["rounded-2xl border border-fog bg-white p-7 md:p-8", c.wide && "sm:col-span-2 lg:col-span-3"]}>
+              {c.tag && <p class="text-xs font-mono uppercase tracking-[0.14em] text-ember mb-3">{c.tag}</p>}
               <h3 class="text-xl md:text-2xl text-ink mb-3">{c.t}</h3>
-              <p class="text-graphite leading-relaxed">{c.p}</p>
+              <p class:list={["text-graphite leading-relaxed", c.wide && "max-w-2xl"]}>{c.p}</p>
             </div>
           ))
         }
